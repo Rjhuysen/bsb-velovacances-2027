@@ -1,0 +1,19 @@
+{
+  "rules": {
+    ".read": true,
+    "houses": {
+      "$id": {
+        ".write": "$id.matches(/^a[0-9]+$/)",
+        ".validate": "!newData.exists() || newData.child('url').isString()"
+      }
+    },
+    "votes": {
+      "$house": {
+        ".write": "$house.matches(/^a[0-9]+$/)",
+        "$voter": {
+          ".validate": "newData.isNumber() && (newData.val() == 1 || newData.val() == -1)"
+        }
+      }
+    }
+  }
+}

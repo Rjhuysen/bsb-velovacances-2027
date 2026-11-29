@@ -1,0 +1,815 @@
+{
+ "a1435311529705703555": {
+  "id": "1435311529705703555",
+  "url": "https://www.airbnb.com/rooms/1435311529705703555",
+  "title": "Family home, in the heart of the Luberon with swimming pool",
+  "location": "Lacoste, Provence-Alpes-Côte d'Azur, France",
+  "bedrooms": 4,
+  "beds": 5,
+  "baths": 2.5,
+  "rating": 4.93,
+  "lat": 43.82768,
+  "lng": 5.26654,
+  "guests": 8,
+  "reviews": 28,
+  "highlights": [
+   {
+    "title": "By Lacoste village",
+    "text": "Lacoste village is about a 5-min walk away, with the Luberon villages within easy reach by car."
+   },
+   {
+    "title": "Pool with a summer kitchen",
+    "text": "A private pool and pool house create an outdoor retreat, with a summer kitchen and lounge space beside the water."
+   },
+   {
+    "title": "Warm, responsive hosting",
+    "text": "Several guests praise Eva's warm, responsive communication and helpful recommendations for the area."
+   }
+  ],
+  "photos": [
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/21510882-b844-41ae-a2b6-869fa43f621c.jpeg",
+   "miso/Hosting-1435311529705703555/original/f74bce9a-f0cd-41ac-a8a0-b81eece4cc6b.jpeg",
+   "miso/Hosting-1435311529705703555/original/e32c7ec7-df60-430a-a285-44435a745a20.jpeg",
+   "miso/Hosting-1435311529705703555/original/2336d145-6588-46a1-bf7c-ec07e48c3c37.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/67d9ee92-0a97-4bec-94b8-0638c8513529.jpeg",
+   "miso/Hosting-1435311529705703555/original/a8e0a0e7-efd1-4ee1-959d-bb3cb12e1f29.png",
+   "miso/Hosting-1435311529705703555/original/33907990-1f01-4201-94fb-bf5f328695ba.jpeg",
+   "miso/Hosting-1435311529705703555/original/27daa6bd-f4ec-480b-aef1-a68cf40481ef.jpeg",
+   "miso/Hosting-1435311529705703555/original/30bf391e-daa8-4ce0-9a8c-c8b5169ea0da.jpeg",
+   "miso/Hosting-1435311529705703555/original/62d5716d-e8a4-426f-950f-df235a403c43.jpeg",
+   "miso/Hosting-1435311529705703555/original/88b54f48-ce5e-4197-b45a-5f44489671bf.jpeg",
+   "miso/Hosting-1435311529705703555/original/6d051235-c7fb-4ea6-9efc-1288132dda69.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/fbac14e9-f2de-452c-b574-fce20dc3ef13.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/49dd5adb-3eb0-498c-8ee6-2fddb941ed95.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/2f3d5cc2-bd18-4a7c-ba1e-a1e8737d7b9e.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/c8b304f1-b30f-4639-976a-745b4e0324bf.jpeg",
+   "miso/Hosting-1435311529705703555/original/4864c1af-c546-4ba9-a8e6-ff7e88baf505.jpeg",
+   "miso/Hosting-1435311529705703555/original/38616ffb-40a6-4978-b456-afddbdbf30af.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/12841b40-cac1-474e-a272-df14900b132e.jpeg",
+   "miso/Hosting-1435311529705703555/original/47ac2013-6aea-4527-964d-25db8dfaa28d.jpeg",
+   "miso/Hosting-1435311529705703555/original/85830f63-a8c1-4740-a297-30a55ed19a3c.jpeg",
+   "miso/Hosting-1435311529705703555/original/a98fb665-fba0-4f23-8b8e-25158c16f962.jpeg",
+   "miso/Hosting-1435311529705703555/original/3bb53d7a-dbe6-427e-b5a0-ea5155953faa.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/7f6c2f51-f8a8-4453-9dc0-b6c9ced1db44.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/495d106a-a5cb-4882-bf95-718afe3afd62.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/c8637cf4-b54a-488e-85a5-e8c638ce409f.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/5257927c-e378-48e8-9791-6fe553ac07fc.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/a0e53a65-4463-460d-94d0-abe99b36a717.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/743a2da7-c3cc-4d8c-a418-a5391cdd4afb.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/407ff3fc-26ca-4427-accb-a721df79c656.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/4a7ddf2d-7d72-46ee-a9cd-fb700c88c193.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/b0ab4df5-6f68-4f2a-9f14-5f1c1feaa141.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/233b64ff-bb29-4066-832a-13287aa73d8f.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/349eb1bc-a4ee-4a10-afaf-52a53e16dd1f.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/5f793782-aa83-45fb-9ffb-32dfb82d7a59.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQzNTMxMTUyOTcwNTcwMzU1NQ==/original/9b081054-afeb-473f-9b1a-125e0f523e9d.jpeg",
+   "miso/Hosting-1435311529705703555/original/96ad602b-567b-44a7-b17a-13b49fa087a3.jpeg",
+   "hosting/Hosting-1435311529705703555/original/991d353f-812d-46e3-9429-6b701175f52a.jpeg",
+   "hosting/Hosting-1435311529705703555/original/a71fd5fe-00ee-4ccd-8f4e-af699668d521.jpeg",
+   "hosting/Hosting-1435311529705703555/original/5afcc86a-5b3a-4e45-9682-87f70fe7371e.jpeg"
+  ],
+  "nearby": [
+   {
+    "name": "Apt",
+    "min": 18,
+    "km": 17
+   },
+   {
+    "name": "Cavaillon",
+    "min": 28,
+    "km": 24
+   },
+   {
+    "name": "Pertuis",
+    "min": 42,
+    "km": 36
+   },
+   {
+    "name": "Salon-de-Provence",
+    "min": 48,
+    "km": 48
+   },
+   {
+    "name": "Aix-en-Provence",
+    "min": 61,
+    "km": 56
+   },
+   {
+    "name": "Marseille",
+    "min": 82,
+    "km": 85
+   },
+   {
+    "name": "Toulon",
+    "min": 114,
+    "km": 140
+   },
+   {
+    "name": "Montpellier",
+    "min": 122,
+    "km": 141
+   }
+  ],
+  "price": 2809,
+  "host": "Andre (Superhost)",
+  "description": "Fully renovated detached villa (250 m²) for 6–8 people at the edge of Lacoste village, in the heart of the Luberon Natural Park. 3 bedrooms downstairs (one en-suite) plus a 70 m² air-conditioned upper floor with a sleeping area, TV lounge and play corner. 8×4 m stone pool with a large pool house and summer kitchen (plancha), pétanque court and private parking. Only the upper floor has A/C; downstairs bedrooms have fans.",
+  "notes": "5-min walk to Lacoste · 7 min Ménerbes · 10 min Bonnieux & Roussillon · 15 min Apt (supermarkets) · 20 min Gordes · 45 min Avignon · 1h10 Marseille / Cassis (sea) · 1h40 Lac de Sainte-Croix (Verdon) — according to the host.",
+  "sleeping": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 king bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 single beds"
+   }
+  ],
+  "mentions": [
+   {
+    "t": "Location",
+    "n": 16
+   },
+   {
+    "t": "Hospitality",
+    "n": 14
+   },
+   {
+    "t": "Decor",
+    "n": 13
+   },
+   {
+    "t": "Pool",
+    "n": 12
+   },
+   {
+    "t": "Indoor spaces",
+    "n": 11
+   },
+   {
+    "t": "Outdoor spaces",
+    "n": 10
+   },
+   {
+    "t": "Family",
+    "n": 9
+   },
+   {
+    "t": "Walkability",
+    "n": 6
+   },
+   {
+    "t": "Comfort",
+    "n": 6
+   }
+  ],
+  "categories": {
+   "cleanliness": 4.9,
+   "accuracy": 4.9,
+   "check-in": 5.0,
+   "communication": 4.9,
+   "location": 4.9,
+   "value": 4.8
+  },
+  "reviewList": [
+   {
+    "name": "Adam",
+    "when": "August 2026",
+    "stars": 5,
+    "text": "The Villa was beautiful, peaceful, spacious, spotless and very comfortable. The pool was welcome respite from the heat, it’s very walkable into Lacoste and a great location for exploring the wider Luberon region."
+   },
+   {
+    "name": "Anne-Sophie",
+    "when": "October 2026",
+    "stars": 5,
+    "text": "The house is very pleasant to stay in, beautifully decorated and well-equipped. We were 2 families and had all the space we needed. Lacoste is within walking distance, as are several walking trails."
+   },
+   {
+    "name": "Lauren",
+    "when": "October 2026",
+    "stars": 5,
+    "text": "Everything is perfectly thought out, functional and equipped. We particularly enjoyed the various furnished outdoor areas, the pool and the barbecue."
+   },
+   {
+    "name": "Christine",
+    "when": "July 2026",
+    "stars": 4,
+    "text": "Light and cheerful place, we enjoyed our stay. The plancha is wonderful. Thank you for all the recommendations."
+   }
+  ],
+  "status": "ok",
+  "createdAt": 1795000000000
+ },
+ "a881822512609036970": {
+  "id": "881822512609036970",
+  "url": "https://www.airbnb.com/rooms/881822512609036970",
+  "title": "Villa Jonoly",
+  "location": "L'Isle-sur-la-Sorgue, Provence-Alpes-Côte d'Azur, France",
+  "bedrooms": 4,
+  "beds": 5,
+  "baths": 3.5,
+  "rating": 4.88,
+  "lat": 43.95068,
+  "lng": 5.07491,
+  "guests": 8,
+  "reviews": 34,
+  "highlights": [
+   {
+    "title": "Near L'Isle-sur-la-Sorgue",
+    "text": "A short drive to L'Isle-sur-la-Sorgue, a charming antique-market town with canals, cafés, and a popular Provençal market."
+   },
+   {
+    "title": "Private pool and sprawling grounds",
+    "text": "A private pool, pétanque court, ping pong table, and multiple terraces across 2,500 m² of grounds."
+   },
+   {
+    "title": "Warm reviews and a helpful concierge",
+    "text": "Guests highlight the outdoor spaces, comfortable beds, and well-equipped kitchen. Several praise concierge David by name."
+   },
+   {
+    "title": "Hosted by Jonathan",
+    "text": "Superhost · 10 years hosting"
+   }
+  ],
+  "photos": [
+   "739f3612-ce7e-4afe-b683-9fa7a923b607.jpg",
+   "1366ec5b-bcc4-4c81-8c69-8dfbdc318d95.jpg",
+   "6711590a-e44c-44b6-888f-63a29d4ab799.jpg",
+   "e14f83f2-336c-4598-a82b-9626b5f688e7.jpg",
+   "169965c6-d11f-4b15-b138-b3fb089d3649.jpg",
+   "e9b23959-c4bf-45f1-9ece-6869056ca7a0.jpg",
+   "71208349-ac5b-4376-a761-2a2890bf84d4.jpg",
+   "293c28fb-921a-4938-aa4b-2acd1f578dc0.jpg",
+   "aada8d52-5660-470f-b986-28c89aacd3c0.jpg",
+   "5b388b87-0e6d-4819-873b-a9f14069defb.jpg",
+   "miso/Hosting-881822512609036970/original/5fa6a9e8-593c-49db-861a-5fe2c921bf90.jpeg",
+   "48221536-4910-41d7-abd4-91d7074d4f71.jpg",
+   "e4a0a002-4a31-40d4-81ff-f829d55fed05.jpg",
+   "miso/Hosting-881822512609036970/original/7d086524-a458-4b3e-936c-d3f5000b32ea.jpeg",
+   "miso/Hosting-881822512609036970/original/07434b6f-3bcd-459b-b601-c3bbfa0c940e.jpeg",
+   "7749728a-5803-437e-a55b-d5491452b7a9.jpg",
+   "2d3e0df6-9dd9-4a74-b6f7-8ffcb4f99576.jpg",
+   "dccab00d-1f6b-4cf3-a654-8a7e0155e761.jpg",
+   "85b7d83f-9afe-4b8f-b937-c6fda19ff888.jpg",
+   "90c9602c-f419-482a-a07b-6bb3bde47b4f.jpg",
+   "miso/Hosting-881822512609036970/original/864700f5-a86b-4957-95fc-34dcf008c5d4.jpeg",
+   "17aec242-d3f1-4d82-a3fd-d63072c38198.jpg",
+   "dddb7cf2-8d88-4899-95fd-41e6ccc9e970.jpg",
+   "7b495978-2db6-4149-bef6-67a56501ebc6.jpg",
+   "f527815d-8d97-4281-a038-80c617067168.jpg",
+   "miso/Hosting-881822512609036970/original/b6e9aba4-a9ee-4a92-bff4-defa254e225f.jpeg",
+   "7246ad11-cc3d-4bf7-9195-65db9344b1cc.jpg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6ODgxODIyNTEyNjA5MDM2OTcw/original/206ab3ae-874d-4848-9c2b-37648779de2d.jpeg",
+   "3570381e-34fb-4e12-bcdc-8ead5f05e3f5.jpg",
+   "371b0008-6e13-444e-8de1-00b369da4999.jpg",
+   "e7449a19-3538-462f-9228-6710dbd13967.jpg",
+   "7332c913-525f-4715-bda2-d063dbcb364e.jpg",
+   "2b88d359-989f-4bdb-874c-4a305ed9e796.jpg",
+   "e2cd29b0-a1e7-4cea-8227-14eb52c231ca.jpg",
+   "4924a51c-9149-4864-9ce5-6a710744095c.jpg",
+   "7be232b5-f4a2-4473-8542-4dcbda54389f.jpg",
+   "1427018a-54f1-4fdb-ab56-38a57dda3b3b.jpg",
+   "da867f4c-4ce7-4e2a-b8e4-b40d84c1c1e1.jpg",
+   "c67ad505-2734-47e4-b1ca-985fceb1f865.jpg",
+   "40d5a1bf-d7af-4b94-9f41-1dc1a1df302f.jpg"
+  ],
+  "nearby": [
+   {
+    "name": "Cavaillon",
+    "min": 25,
+    "km": 16
+   },
+   {
+    "name": "Carpentras",
+    "min": 29,
+    "km": 18
+   },
+   {
+    "name": "Entraigues-sur-la-Sorgue",
+    "min": 30,
+    "km": 19
+   },
+   {
+    "name": "Avignon",
+    "min": 44,
+    "km": 32
+   },
+   {
+    "name": "Aix-en-Provence",
+    "min": 68,
+    "km": 77
+   },
+   {
+    "name": "Marseille",
+    "min": 80,
+    "km": 91
+   },
+   {
+    "name": "Nîmes",
+    "min": 81,
+    "km": 76
+   },
+   {
+    "name": "Montpellier",
+    "min": 116,
+    "km": 128
+   }
+  ],
+  "price": 3070,
+  "host": "Jonathan",
+  "description": "Villa on a peaceful hillside 5 minutes from the centre of L'Isle-sur-la-Sorgue, with a gorgeous view over the valley. Large 10×5 m pool with beach entry, pétanque court, ping-pong table and several terraces on 2,500 m² of grounds. Open-plan living/dining/kitchen downstairs; three bedrooms air-conditioned, one with a fan.",
+  "notes": "Weekly rental in season with Friday-to-Friday arrivals in summer — check with the host about a Sunday start. On-site concierge welcome.",
+  "sleeping": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 queen bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 queen bed"
+   }
+  ],
+  "mentions": [
+   {
+    "t": "Pool",
+    "n": 23
+   },
+   {
+    "t": "Location",
+    "n": 16
+   },
+   {
+    "t": "Outdoor spaces",
+    "n": 15
+   },
+   {
+    "t": "Hospitality",
+    "n": 15
+   },
+   {
+    "t": "Family",
+    "n": 13
+   },
+   {
+    "t": "Kitchen",
+    "n": 10
+   },
+   {
+    "t": "Nearby",
+    "n": 9
+   },
+   {
+    "t": "Air conditioning",
+    "n": 8
+   },
+   {
+    "t": "Cleanliness",
+    "n": 6
+   }
+  ],
+  "categories": {
+   "cleanliness": 4.9,
+   "accuracy": 4.7,
+   "check-in": 4.8,
+   "communication": 5.0,
+   "location": 4.9,
+   "value": 4.7
+  },
+  "reviewList": [
+   {
+    "name": "Lex",
+    "when": "September 2026",
+    "stars": 5,
+    "text": "The pool was the highlight for us; we visited during a heatwave, with A/C in the bedrooms to cool off in the evenings. Host very helpful, beautiful places a short drive away, lovely hikes in the hills at your door."
+   },
+   {
+    "name": "Kathrine",
+    "when": "July 2026",
+    "stars": 5,
+    "text": "Cozy house with good facilities in very beautiful surroundings. The pool area was fantastic, and we enjoyed the pétanque court and the pergola. Close to town, yet quiet and secluded."
+   },
+   {
+    "name": "Virginie",
+    "when": "August 2026",
+    "stars": 5,
+    "text": "Beautiful decor in light tones, pleasant bedrooms and very comfortable beds, three shower rooms upstairs, well-equipped kitchen and two beautiful terraces."
+   },
+   {
+    "name": "Ermina",
+    "when": "May 2026",
+    "stars": 5,
+    "text": "Very relaxing. The house was exactly like the photos, very clean. The pool was clean and well maintained. Excellent, responsive hosts."
+   }
+  ],
+  "status": "ok",
+  "createdAt": 1795000000001
+ },
+ "a1092477940780087323": {
+  "id": "1092477940780087323",
+  "url": "https://www.airbnb.com/rooms/1092477940780087323",
+  "title": "Villa Chevalier",
+  "location": "Villes-sur-Auzon, Provence-Alpes-Côte d'Azur, France",
+  "bedrooms": 4,
+  "beds": 8,
+  "baths": 2.5,
+  "rating": 5.0,
+  "lat": 44.05646,
+  "lng": 5.23849,
+  "guests": 8,
+  "reviews": 33,
+  "highlights": [
+   {
+    "title": "Top 5% of homes",
+    "text": "This home is highly ranked based on ratings, reviews, and reliability."
+   },
+   {
+    "title": "In Villes-sur-Auzon, walk to the village",
+    "text": "A bakery, cafés, and shops are a short walk away in the village of Villes-sur-Auzon"
+   },
+   {
+    "title": "Private heated pool and garden",
+    "text": "A heated private pool, alfresco dining area, and sun loungers in a landscaped garden"
+   },
+   {
+    "title": "Stylish, spotless, and well equipped",
+    "text": "Guests highlight the stylish décor, spotless cleanliness, and a kitchen equipped for serious cooking"
+   },
+   {
+    "title": "Hosted by Martine",
+    "text": "Superhost · 3 years hosting"
+   }
+  ],
+  "photos": [
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw==/original/31665c2f-fbc7-44a0-82e2-b222fdb4a540.jpeg",
+   "miso/Hosting-1092477940780087323/original/d6ea6f32-7488-4f9f-8075-906e5f64a57d.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/45a5c67a-0640-41a1-9855-90a219312264.jpeg",
+   "miso/Hosting-1092477940780087323/original/b7273149-fc8a-4fc5-bcd8-5b27a1e7bb4d.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/a789e440-d030-4244-9b31-a2ef5398dee5.jpeg",
+   "miso/Hosting-1092477940780087323/original/fe021752-a885-4813-b1d5-2da784b22a9b.jpeg",
+   "miso/Hosting-1092477940780087323/original/fa94bc4f-61a3-4532-82a3-f98116550364.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw==/original/015413f6-dcd7-4e5e-a89f-0f8669228632.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw==/original/a029c59d-e82f-41d6-9b66-f3e4ce790781.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/8572662f-028d-47dc-a7e8-b7cf5672ca09.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/966b0e64-67cc-4520-bb15-a0f9d12e53ed.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/a4031c8f-ced1-4a1f-b4db-9353fcb679e9.jpeg",
+   "miso/Hosting-1092477940780087323/original/b78ecf00-fb03-4057-a6fd-d14a8fdb0437.jpeg",
+   "miso/Hosting-1092477940780087323/original/fb64bf6c-3034-40de-be7a-f7c90b7c5333.jpeg",
+   "miso/Hosting-1092477940780087323/original/ef50bc9b-66f4-4519-a68c-227092dd4085.jpeg",
+   "miso/Hosting-1092477940780087323/original/8540fcf5-4834-4afb-8c35-f9eb0229e36e.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/0700ee7d-b0d4-4606-9e04-807749fb5c52.jpeg",
+   "miso/Hosting-1092477940780087323/original/d11de5c4-3254-4dd1-961a-3b31eb23f875.jpeg",
+   "miso/Hosting-1092477940780087323/original/706d094b-cfc6-47b9-8ca7-717e3903ef30.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/f5f34da5-4f55-482f-bbaf-4984eca84b1d.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/af7e80d2-43b0-4c6f-ab33-16dc8c933148.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/332ac58d-06b1-46f3-9831-4a21fabe3981.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/fd594a40-de01-453c-b805-192c74d15af0.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/ddd64191-f6f9-4fcb-8e8a-469cc85fe2ea.jpeg",
+   "miso/Hosting-1092477940780087323/original/88856148-3430-4512-8af7-bfbcca54aaf4.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/0c74ec8e-2b6c-4d35-9784-f8f591b8bb11.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/719eb1d8-09d7-4e89-81f1-53ada07ebba8.jpeg",
+   "miso/Hosting-1092477940780087323/original/3a157359-427e-4d7a-8d61-5a84e4a0d7d8.jpeg",
+   "miso/Hosting-1092477940780087323/original/27f1bdb7-ffd8-4c75-927a-c913fef4c8fd.jpeg",
+   "miso/Hosting-1092477940780087323/original/ab80d660-6c40-4afc-8af6-0e18a139e4a6.jpeg",
+   "miso/Hosting-1092477940780087323/original/8e14fd7f-c1c5-4f9a-81ea-0dd3374122fc.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/157f3ff8-88d2-41d9-b617-38233e9d64c7.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/54c2fbee-7053-45b9-9e6c-86943e0ee855.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/ea340bc3-cfb9-4b15-94a9-ec0f04e87e68.jpeg",
+   "miso/Hosting-1092477940780087323/original/32ab3b5b-ab58-4704-9c8d-ed3fe35fe63f.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/eccf8c6c-aa8c-4306-975f-ef70da8578e1.jpeg",
+   "hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA5MjQ3Nzk0MDc4MDA4NzMyMw%3D%3D/original/878e7565-3695-40fa-8013-8cf3ba77a7c0.jpeg"
+  ],
+  "nearby": [
+   {
+    "name": "Carpentras",
+    "min": 25,
+    "km": 19
+   },
+   {
+    "name": "L'Isle-sur-la-Sorgue",
+    "min": 37,
+    "km": 31
+   },
+   {
+    "name": "Vaison-la-Romaine",
+    "min": 41,
+    "km": 33
+   },
+   {
+    "name": "Avignon",
+    "min": 45,
+    "km": 44
+   },
+   {
+    "name": "Apt",
+    "min": 57,
+    "km": 48
+   },
+   {
+    "name": "Salon-de-Provence",
+    "min": 65,
+    "km": 81
+   },
+   {
+    "name": "Marseille",
+    "min": 100,
+    "km": 130
+   },
+   {
+    "name": "Montpellier",
+    "min": 118,
+    "km": 141
+   }
+  ],
+  "price": 3017,
+  "host": "Martine",
+  "description": "Brand-new, fully air-conditioned modern villa at the edge of Villes-sur-Auzon, at the foot of the Gorges de la Nesque with an unobstructed view over the Provençal valley. Bright open living/dining/kitchen, 4 bedrooms and 2 bathrooms upstairs. Private heated pool and landscaped garden; bakery, cafés and shops a short walk away. Close to Mont Ventoux.",
+  "notes": "In Airbnb's top 5% of homes. Pool max depth ≈1.5 m. All bedrooms have 2 single beds (two rooms can be joined into a 180 cm double).",
+  "sleeping": [
+   {
+    "room": "Bedroom 1",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "2 single beds"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "2 single beds"
+   }
+  ],
+  "mentions": [
+   {
+    "t": "Hospitality",
+    "n": 16
+   },
+   {
+    "t": "Pool",
+    "n": 15
+   },
+   {
+    "t": "Location",
+    "n": 15
+   },
+   {
+    "t": "Walkability",
+    "n": 10
+   },
+   {
+    "t": "Decor",
+    "n": 9
+   },
+   {
+    "t": "Cleanliness",
+    "n": 7
+   },
+   {
+    "t": "Biking",
+    "n": 6
+   },
+   {
+    "t": "Air conditioning",
+    "n": 6
+   },
+   {
+    "t": "Amenities",
+    "n": 6
+   }
+  ],
+  "categories": {
+   "cleanliness": 5.0,
+   "accuracy": 5.0,
+   "check-in": 5.0,
+   "communication": 5.0,
+   "location": 4.9,
+   "value": 4.9
+  },
+  "reviewList": [
+   {
+    "name": "Mette",
+    "when": "July 2026",
+    "stars": 5,
+    "text": "Everything was perfect – stylish, spotless, and equipped with everything we needed. We loved the peaceful surroundings, the pool, and the charming village of Villes-sur-Auzon."
+   },
+   {
+    "name": "Henrik",
+    "when": "May 2026",
+    "stars": 5,
+    "text": "Beautiful house with all the comforts you could need, exactly as shown. Peaceful, yet you can walk to the village in a few minutes. Hosts quick and hassle-free."
+   },
+   {
+    "name": "Emma",
+    "when": "August 2026",
+    "stars": 5,
+    "text": "Superb villa, perfectly equipped, very clean and close to the heart of the village. The pool is good for children who are not yet great swimmers (max depth about 1.50 m)."
+   },
+   {
+    "name": "Stuart",
+    "when": "June 2026",
+    "stars": 5,
+    "text": "Almost afraid to recommend because it will be difficult to book again! Our third visit to this region; we would love to return to this home the most."
+   }
+  ],
+  "status": "ok",
+  "createdAt": 1795000000002
+ },
+ "a1653097167494402093": {
+  "id": "1653097167494402093",
+  "url": "https://www.airbnb.com/rooms/1653097167494402093",
+  "title": "Aux Courteilles, charm and calm",
+  "location": "Val de Louyre et Caudeau, Nouvelle-Aquitaine, France",
+  "bedrooms": 4,
+  "beds": 4,
+  "baths": 3.0,
+  "rating": 5.0,
+  "lat": 44.9548,
+  "lng": 0.7158,
+  "guests": 8,
+  "reviews": 5,
+  "highlights": [
+   {
+    "title": "In the Périgord countryside",
+    "text": "A stone house between forest and fields in the Périgord countryside, with total peace and quiet"
+   },
+   {
+    "title": "Oversized private pool and grounds",
+    "text": "A large private pool with a pool house, set in a 4-hectare park with sun loungers and a BBQ"
+   },
+   {
+    "title": "Exceeds expectations, per guests",
+    "text": "Guests describe the house as even better than the photos, with several already planning return visits"
+   }
+  ],
+  "photos": [
+   "hosting/Hosting-1653097167494402093/original/7bbc07b4-52ac-4602-a889-1b2d6526a8b3.jpeg",
+   "hosting/Hosting-1653097167494402093/original/7680faa3-44b0-4527-a5d5-fd4daba16b19.jpeg",
+   "hosting/Hosting-1653097167494402093/original/cb438f46-509a-4b27-aa16-2d5226bee1f3.jpeg",
+   "hosting/Hosting-1653097167494402093/original/69b87682-d3fa-492a-a103-12c0e3960cfa.jpeg",
+   "hosting/Hosting-1653097167494402093/original/c6c6899a-cce7-43f0-bd22-62e1bcc4ce71.jpeg",
+   "hosting/Hosting-1653097167494402093/original/d3408a12-d57f-41d0-8eb0-8dc9a1b47e31.jpeg",
+   "hosting/Hosting-1653097167494402093/original/72355004-9999-4091-ad0a-f5e728316da6.jpeg",
+   "hosting/Hosting-1653097167494402093/original/cbb50158-921e-4dbe-802b-3449fb74f910.jpeg",
+   "hosting/Hosting-1653097167494402093/original/70860932-4558-42a9-b7de-862bb4cc153c.jpeg",
+   "hosting/Hosting-1653097167494402093/original/9208ca6b-7ff0-46ab-a6c1-d26c33ecb7b3.jpeg",
+   "hosting/Hosting-1653097167494402093/original/b651468d-a28f-4763-8be2-d796626bf217.jpeg",
+   "hosting/Hosting-1653097167494402093/original/95923f80-2496-46f9-a827-b776b8784541.jpeg",
+   "hosting/Hosting-1653097167494402093/original/84cd70b7-635d-498f-ae5b-1e8d66ddb1ba.jpeg",
+   "hosting/Hosting-1653097167494402093/original/59f50200-fb66-447b-94da-ec2c8b681fe9.jpeg",
+   "hosting/Hosting-1653097167494402093/original/4175789d-1b2e-4564-b25a-c33624c7ea8d.jpeg",
+   "hosting/Hosting-1653097167494402093/original/277fa473-60b0-4e8d-9829-73155beb8523.jpeg",
+   "hosting/Hosting-1653097167494402093/original/48b89ed8-4feb-4011-9acb-652536c2bb6a.jpeg",
+   "hosting/Hosting-1653097167494402093/original/deaaa2c4-79c4-4aef-82fa-dd1b27e92f44.jpeg",
+   "hosting/Hosting-1653097167494402093/original/0a9ba4f0-0a1d-45cc-81c4-d66c1ff912cc.jpeg",
+   "hosting/Hosting-1653097167494402093/original/4ebfe15a-7f3e-47d1-9bf7-5027a52aa6cc.jpeg",
+   "hosting/Hosting-1653097167494402093/original/53224199-c89b-495b-9d92-948bea6b76e9.jpeg",
+   "hosting/Hosting-1653097167494402093/original/e1dbec59-0e1b-4fcd-95c3-e62b274238ad.jpeg",
+   "hosting/Hosting-1653097167494402093/original/47704174-0eee-476e-a4e4-8ae42a4cb987.jpeg",
+   "hosting/Hosting-1653097167494402093/original/5c2a62da-0ec2-4400-afd1-0083c9061703.jpeg",
+   "hosting/Hosting-1653097167494402093/original/0b989039-1d27-49c6-a2be-e2e587c66bae.jpeg",
+   "hosting/Hosting-1653097167494402093/original/4a42f4eb-d0dd-4795-86cc-0a5bc5995fb4.jpeg",
+   "hosting/Hosting-1653097167494402093/original/1f61ccec-c9fa-4192-9663-45384cf9d83a.jpeg",
+   "hosting/Hosting-1653097167494402093/original/b031d69a-15ed-4d65-ad6d-4c2d91c4d76d.jpeg",
+   "hosting/Hosting-1653097167494402093/original/8d48cc7c-22a9-4634-836f-a8d80b1865fa.jpeg",
+   "hosting/Hosting-1653097167494402093/original/4a058956-d542-4c53-af8c-2ebbc15e4bf2.jpeg",
+   "hosting/Hosting-1653097167494402093/original/259b482a-4f4e-4076-9eaa-bcb090715bcd.jpeg",
+   "hosting/Hosting-1653097167494402093/original/2160497f-4623-43ad-8c8d-28fdd457e850.jpeg",
+   "hosting/Hosting-1653097167494402093/original/d26ae7d5-939f-4e7f-b80e-37be6bcb9a25.jpeg",
+   "hosting/Hosting-1653097167494402093/original/0cb4d9be-6a34-4655-9ac8-eac8fa92559e.jpeg",
+   "hosting/Hosting-1653097167494402093/original/48c17722-8910-461c-b473-26d142df045e.jpeg",
+   "hosting/Hosting-1653097167494402093/original/7a7c7fb9-193c-4be2-8160-b42bfdc00895.jpeg",
+   "hosting/Hosting-1653097167494402093/original/aa5a25da-118f-45f1-95a1-f9595a64ee97.jpeg",
+   "hosting/Hosting-1653097167494402093/original/7d543132-87af-45e5-b9a2-0484fe40b102.jpeg",
+   "hosting/Hosting-1653097167494402093/original/fa2c00a0-c287-4f79-8c78-e7e2efe5885e.jpeg",
+   "hosting/Hosting-1653097167494402093/original/402bdd55-a17e-4197-ae53-d440fa4bd6c8.jpeg"
+  ],
+  "nearby": [
+   {
+    "name": "Bergerac",
+    "min": 35,
+    "km": 26
+   },
+   {
+    "name": "Périgueux",
+    "min": 41,
+    "km": 37
+   },
+   {
+    "name": "Bordeaux",
+    "min": 114,
+    "km": 140
+   },
+   {
+    "name": "Limoges",
+    "min": 135,
+    "km": 190
+   }
+  ],
+  "price": 2499,
+  "host": "Jennifer",
+  "description": "Completely renovated stone house on the 4-hectare Domaine des Courteilles, between forest and fields at the edge of a quiet hamlet in the Périgord (Dordogne). 4 bedrooms and 3 bathrooms, large open kitchen, unobstructed countryside views. Huge 20×8 m pool with a cosy pool house (with fireplace), sun loungers and BBQ.",
+  "notes": "One double bedroom on the ground floor, three upstairs. Supermarket in Vergt (10 min); bakery & pharmacy in Sainte-Alvère (7 min); weekly markets in both.",
+  "sleeping": [
+   {
+    "room": "Bedroom 1",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 2",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 3",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Bedroom 4",
+    "beds": "1 double bed"
+   },
+   {
+    "room": "Living room",
+    "beds": "2 couches"
+   }
+  ],
+  "mentions": [
+   {
+    "t": "Pool",
+    "n": 4
+   },
+   {
+    "t": "Amenities",
+    "n": 3
+   },
+   {
+    "t": "Decor",
+    "n": 3
+   },
+   {
+    "t": "Family",
+    "n": 3
+   },
+   {
+    "t": "Indoor spaces",
+    "n": 3
+   },
+   {
+    "t": "Location",
+    "n": 2
+   }
+  ],
+  "categories": {
+   "cleanliness": 4.8,
+   "accuracy": 5.0,
+   "check-in": 5.0,
+   "communication": 5.0,
+   "location": 4.8,
+   "value": 4.8
+  },
+  "reviewList": [
+   {
+    "name": "Gillian",
+    "when": "September 2026",
+    "stars": 5,
+    "text": "The house is even better than the photos. Such a beautiful house and peaceful setting. House had everything we needed."
+   },
+   {
+    "name": "Dominique",
+    "when": "August 2026",
+    "stars": 5,
+    "text": "A haven of peace. The pool is incredible in terms of its size, and the restoration and decoration are just perfect. Both adults and children were delighted."
+   },
+   {
+    "name": "Audrey",
+    "when": "July 2026",
+    "stars": 5,
+    "text": "Beautifully decorated, real vacation feeling. The pool house is super cozy, day and evening by the fireplace. Total peace and quiet in the middle of nature — you see deer."
+   },
+   {
+    "name": "Mollie",
+    "when": "June 2026",
+    "stars": 5,
+    "text": "Beautiful house, beautiful location. Lovely kitchen for cooking; supermarket and bakery close enough. The pool house was much appreciated in the heatwave."
+   }
+  ],
+  "status": "ok",
+  "createdAt": 1795000000003
+ }
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BSB velovacances 2027</title>
+<meta name="description" content="Shortlist of holiday houses for 20–27 June 2027 — vote and add your own.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚲</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menuBtn" class="icon-btn" aria-label="Show or hide the house list" aria-expanded="true">
+    <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <div class="brand">
+    <h1 id="title">BSB velovacances 2027</h1>
+    <div class="sub" id="tripSub"></div>
+  </div>
+  <button id="addBtn" class="btn primary"><span class="plus">+</span><span class="lbl">Add a house</span></button>
+</header>
+
+<div class="layout">
+  <aside id="sidebar" class="sidebar">
+    <div class="list-head">
+      <div><strong id="count">0</strong> <span id="countLbl">houses</span></div>
+      <label class="sort">Sort
+        <select id="sortSel">
+          <option value="votes">Most votes</option>
+          <option value="price">Lowest price</option>
+          <option value="rating">Best rating</option>
+          <option value="newest">Newest</option>
+        </select>
+      </label>
+    </div>
+    <div id="modeNote" class="mode-note" hidden></div>
+    <ul id="list" class="list"></ul>
+  </aside>
+
+  <main class="map-wrap">
+    <div id="map"></div>
+    <section id="detail" class="detail" aria-hidden="true"></section>
+  </main>
+</div>
+
+<dialog id="addDlg" class="dlg">
+  <form id="addForm" method="dialog">
+    <h2>Add a house</h2>
+    <p class="muted">Paste an Airbnb link. Photos, location, rooms and nearby towns are fetched automatically within about 15–30 minutes.</p>
+    <label>Airbnb link <span class="req">*</span>
+      <input id="fUrl" type="url" required placeholder="https://www.airbnb.be/rooms/123456789…">
+    </label>
+    <div class="row2">
+      <label>Total price for the week (€)
+        <input id="fPrice" type="number" min="0" step="1" placeholder="e.g. 2900">
+      </label>
+      <label>Your name
+        <input id="fName" type="text" maxlength="40" placeholder="optional">
+      </label>
+    </div>
+    <label>Why this one?
+      <textarea id="fNote" rows="2" maxlength="300" placeholder="optional"></textarea>
+    </label>
+    <p id="fMsg" class="form-msg" role="status"></p>
+    <div class="dlg-actions">
+      <button type="button" class="btn" id="addCancel">Cancel</button>
+      <button type="submit" class="btn primary" id="addSubmit">Add house</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

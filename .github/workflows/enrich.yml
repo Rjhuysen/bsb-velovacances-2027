@@ -1,0 +1,35 @@
+name: Fetch details for new houses
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # GitHub may run this a bit later than scheduled
+  workflow_dispatch:
+
+concurrency:
+  group: enrich
+  cancel-in-progress: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read database URL from config.js
+        id: cfg
+        run: |
+          url=$(grep -oE 'databaseURL:[[:space:]]*"[^"]+"' config.js | sed -E 's/.*"([^"]+)"/\1/' || true)
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+      - name: Cache town list
+        if: steps.cfg.outputs.url != ''
+        uses: actions/cache@v4
+        with:
+          path: scripts/.cache
+          key: geonames-cities5000-v1
+      - uses: actions/setup-python@v5
+        if: steps.cfg.outputs.url != ''
+        with:
+          python-version: "3.12"
+      - name: Enrich pending houses
+        if: steps.cfg.outputs.url != ''
+        run: python scripts/enrich.py firebase "${{ steps.cfg.outputs.url }}"
