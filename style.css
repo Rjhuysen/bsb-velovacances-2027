@@ -163,6 +163,12 @@ body.list-hidden .sidebar { margin-left: calc(-1 * var(--sidebar-w)); }
 .drive { display: grid; grid-template-columns: 1fr auto auto; gap: 6px 14px; font-size: 13.5px; }
 .drive .t { font-weight: 600; text-align: right; }
 .drive .k { color: var(--muted); text-align: right; }
+.terrain { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.45; }
+.t-label { flex: none; font-weight: 700; font-size: 12.5px; padding: 3px 10px; border-radius: 999px; background: var(--chip); }
+.t-flat { background: #e6f6ee; color: #17744a; }
+.t-rolling { background: #eef4d9; color: #56691a; }
+.t-hilly { background: #fdf0d8; color: #8a5a00; }
+.t-mountainous { background: #fde4e2; color: #8a2b25; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { background: var(--chip); border-radius: 999px; padding: 4px 10px; font-size: 12.5px; }
 .chip i { font-style: normal; color: var(--muted); margin-left: 3px; }

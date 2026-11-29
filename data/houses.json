@@ -205,7 +205,15 @@
    }
   ],
   "status": "ok",
-  "createdAt": 1795000000000
+  "createdAt": 1795000000000,
+  "terrain": {
+   "label": "Hilly",
+   "home": 355,
+   "min": 70,
+   "max": 752,
+   "max25": 990
+  },
+  "cycling": "Classic Luberon riding: quiet lanes between hilltop villages (Bonnieux, Ménerbes, Gordes, Roussillon), with lots of short, steep climbs. Flat option: the Véloroute du Calavon, a bike path on an old railway line (Coustellet–Apt). Big day out: Mont Ventoux from Bédoin (21 km at ~7.5%), about an hour's drive away."
  },
  "a881822512609036970": {
   "id": "881822512609036970",
@@ -232,10 +240,6 @@
    {
     "title": "Warm reviews and a helpful concierge",
     "text": "Guests highlight the outdoor spaces, comfortable beds, and well-equipped kitchen. Several praise concierge David by name."
-   },
-   {
-    "title": "Hosted by Jonathan",
-    "text": "Superhost · 10 years hosting"
    }
   ],
   "photos": [
@@ -417,7 +421,15 @@
    }
   ],
   "status": "ok",
-  "createdAt": 1795000000001
+  "createdAt": 1795000000001,
+  "terrain": {
+   "label": "Hilly",
+   "home": 146,
+   "min": 26,
+   "max": 614,
+   "max25": 907
+  },
+  "cycling": "Flat along the Sorgue around town, while the Monts de Vaucluse start right behind the house: Fontaine-de-Vaucluse, Gordes and the climb past Sénanque Abbey to the Col de Murs. Mont Ventoux (Bédoin side) is about 40 min away by car."
  },
  "a1092477940780087323": {
   "id": "1092477940780087323",
@@ -448,10 +460,6 @@
    {
     "title": "Stylish, spotless, and well equipped",
     "text": "Guests highlight the stylish décor, spotless cleanliness, and a kitchen equipped for serious cooking"
-   },
-   {
-    "title": "Hosted by Martine",
-    "text": "Superhost · 3 years hosting"
    }
   ],
   "photos": [
@@ -630,7 +638,15 @@
    }
   ],
   "status": "ok",
-  "createdAt": 1795000000002
+  "createdAt": 1795000000002,
+  "terrain": {
+   "label": "Mountainous",
+   "home": 311,
+   "min": 77,
+   "max": 1446,
+   "max25": 1446
+  },
+  "cycling": "Best base for climbers: the Gorges de la Nesque road starts in the village (~20 km of steady, gentle climbing at ~4%, very scenic). Mont Ventoux from Bédoin (21 km at ~7.5%) is a 15-min ride/drive away, or climb it via Sault after the Nesque. Expect plenty of elevation on most loops."
  },
  "a1653097167494402093": {
   "id": "1653097167494402093",
@@ -810,6 +826,14 @@
    }
   ],
   "status": "ok",
-  "createdAt": 1795000000003
+  "createdAt": 1795000000003,
+  "terrain": {
+   "label": "Rolling",
+   "home": 158,
+   "min": 49,
+   "max": 248,
+   "max25": 248
+  },
+  "cycling": "Rolling Périgord countryside: quiet lanes and short punchy climbs (rarely more than 100–150 m), no big cols. Good for relaxed loops through villages and down to the Dordogne valley (Cingle de Trémolat, Lalinde)."
  }
 }

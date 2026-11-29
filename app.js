@@ -138,6 +138,7 @@ function renderList() {
         ${facts ? `<div class="facts">${facts}</div>` : ""}
         ${h.price ? `<div class="price-line"><span class="price">${eur(h.price)}</span><span class="pp">${eur(h.price / TRIP.guests / nights)} pp/night</span></div>` : `<div class="pp">price not set</div>`}
         ${near ? `<div class="near">🚗 ${near}</div>` : ""}
+        ${h.terrain ? `<div class="near">🚴 <b>${esc(h.terrain.label)}</b> · ${h.terrain.min}–${h.terrain.max} m around</div>` : ""}
         <div class="card-foot">${statusBadge(h) || "<span></span>"}${voteHtml(id)}</div>
       </div>
     </li>`;
@@ -207,6 +208,10 @@ function renderDetail() {
       ${h.status === "failed" ? `<div class="d-sec"><div class="note-box">Couldn't fetch the details from Airbnb automatically${h.error ? ` (${esc(h.error)})` : ""}. Open the listing for the full info.</div></div>` : ""}
       ${h.note ? sec(`Why ${esc(h.addedBy || "someone")} likes it`, `<div class="note-box">${esc(h.note)}</div>`) : (h.addedBy ? sec("Added by", `<p>${esc(h.addedBy)}</p>`) : "")}
       ${sec("Nearby · driving time", h.nearby && h.nearby.length ? `<div class="drive">${h.nearby.map((n) => `<span>${esc(n.name)}</span><span class="t">${fmtMin(n.min)}</span><span class="k">${n.km} km</span>`).join("")}</div>` : "")}
+      ${sec("Cycling", h.terrain || h.cycling ? `
+        ${h.terrain ? `<div class="terrain"><span class="t-label t-${esc(h.terrain.label.toLowerCase())}">${esc(h.terrain.label)}</span>
+          <span class="muted">House at ${h.terrain.home} m · ${h.terrain.min}–${h.terrain.max} m within 15 km · highest point within 25 km: ${h.terrain.max25} m</span></div>` : ""}
+        ${h.cycling ? `<p style="margin-top:8px">${esc(h.cycling)}</p>` : ""}` : "")}
       ${sec("Guests say", h.highlights && h.highlights.length ? `<div class="hl">${h.highlights.map((x) => `<div><b>${esc(x.title)}</b>${esc(x.text)}</div>`).join("")}</div>` : "")}
       ${sec("The house", h.description ? `<p>${esc(h.description)}</p>` : "")}
       ${sec("Good to know", h.notes ? `<p>${esc(h.notes)}</p>` : "")}

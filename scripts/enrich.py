@@ -99,7 +99,7 @@ def scrape(lid):
         if o.get("__typename") == "ListingPdpHighlight":
             head = ((o.get("headline") or {}).get("localizedContent") or "").strip()
             body = ((o.get("body") or {}).get("localizedContent") or "").strip()
-            if head and not any(x["title"] == head for x in highlights):
+            if head and not head.startswith("Hosted by") and not any(x["title"] == head for x in highlights):
                 highlights.append({"title": head, "text": body})
     for b in json_blobs(html):
         walk(b, hl)
@@ -219,11 +219,49 @@ def nearby(lat, lng):
     return res
 
 
+def terrain(lat, lng):
+    """How hilly is it for cycling? Samples elevation on rings around the house."""
+    pts = [(lat, lng, 0)]
+    for r in (4, 8, 12, 16, 25):
+        for k in range(12):
+            a = 2 * math.pi * k / 12
+            dlat = r / 111.0 * math.cos(a)
+            dlng = r / (111.0 * math.cos(math.radians(lat))) * math.sin(a)
+            pts.append((lat + dlat, lng + dlng, r))
+    url = ("https://api.open-meteo.com/v1/elevation?latitude="
+           + ",".join(f"{p[0]:.4f}" for p in pts) + "&longitude=" + ",".join(f"{p[1]:.4f}" for p in pts))
+    el = json.loads(get(url, ua=UA_TOOL))["elevation"]
+    home = el[0]
+    near = [e for e, p in zip(el, pts) if p[2] <= 16]
+    wide = el
+    relief = max(near) - min(near)
+    # roughness: average height difference between neighbouring sample points on each ring
+    steps = []
+    for r in (4, 8, 12, 16):
+        ring = [e for e, p in zip(el, pts) if p[2] == r]
+        steps += [abs(ring[i] - ring[i - 1]) for i in range(len(ring))]
+    rough = sum(steps) / len(steps)
+    if relief < 120 and rough < 25:
+        label = "Flat"
+    elif relief < 350 and rough < 70:
+        label = "Rolling"
+    elif max(wide) < 1300 and relief < 900:
+        label = "Hilly"
+    else:
+        label = "Mountainous"
+    return {"label": label, "home": round(home), "min": round(min(near)), "max": round(max(near)),
+            "max25": round(max(wide))}
+
+
 def enrich(lid):
     data = scrape(lid)
     if data.get("lat") is not None:
         time.sleep(1)
         data["nearby"] = nearby(data["lat"], data["lng"])
+        try:
+            data["terrain"] = terrain(data["lat"], data["lng"])
+        except Exception as e:
+            print("terrain failed", e, file=sys.stderr)
     return data
 
 
