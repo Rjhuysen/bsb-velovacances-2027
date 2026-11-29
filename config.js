@@ -6,5 +6,7 @@ window.TRIP = {
   checkIn: "2027-06-20",
   checkOut: "2027-06-27",
   guests: 8,
-  firebaseConfig: null,
+  firebaseConfig: {
+    databaseURL: "https://bsbvelovacances-default-rtdb.europe-west1.firebasedatabase.app",
+  },
 };
