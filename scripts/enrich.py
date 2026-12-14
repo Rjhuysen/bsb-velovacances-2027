@@ -269,7 +269,8 @@ def run_firebase(db):
     db = db.rstrip("/")
     houses = json.loads(get(f"{db}/houses.json", ua=UA_TOOL) or "null") or {}
     todo = {k: v for k, v in houses.items() if (v or {}).get("status") == "pending"}
-    print(f"{len(todo)} pending house(s)")
+    if todo:
+        print(f"{len(todo)} pending house(s)", flush=True)
     for key, h in todo.items():
         lid = listing_id(h.get("url", ""))
         patch = {}
@@ -290,8 +291,21 @@ def run_firebase(db):
             patch = {"status": "failed", "error": str(e)[:200]}
         get(f"{db}/houses/{key}.json", ua=UA_TOOL, data=json.dumps(patch).encode(),
             method="PATCH", headers={"Content-Type": "application/json"})
-        print(key, lid, patch.get("status"), patch.get("error", ""))
+        print(key, lid, patch.get("status"), patch.get("error", ""), flush=True)
         time.sleep(2)
+
+
+def watch(db, seconds, every=60):
+    """Keep checking for new houses for `seconds`, so they are filled in within about a minute."""
+    end = time.time() + seconds
+    while True:
+        try:
+            run_firebase(db)
+        except Exception as e:
+            print("check failed:", e, flush=True)
+        if time.time() + every >= end:
+            break
+        time.sleep(every)
 
 
 if __name__ == "__main__":
@@ -300,6 +314,8 @@ if __name__ == "__main__":
         print(json.dumps([enrich(i) for i in sys.argv[2:]], ensure_ascii=False, indent=1))
     elif len(sys.argv) == 3 and sys.argv[1] == "firebase":
         run_firebase(sys.argv[2])
+    elif len(sys.argv) == 4 and sys.argv[1] == "watch":
+        watch(sys.argv[2], int(sys.argv[3]))
     else:
         print(__doc__)
         sys.exit(1)

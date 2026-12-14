@@ -1,21 +1,36 @@
 name: Fetch details for new houses
 
+# One run keeps watching the database for ~5h40 and fills in new houses within
+# about a minute, then starts the next run itself. The schedule below only
+# restarts the chain if it ever stops (GitHub runs schedules late and rarely).
+# It stops by itself after the trip (end of June 2027).
+
 on:
   schedule:
-    - cron: "*/15 * * * *"   # GitHub may run this a bit later than scheduled
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 concurrency:
   group: enrich
   cancel-in-progress: false
 
+permissions:
+  contents: read
+  actions: write
+
 jobs:
   enrich:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 355
     steps:
+      - name: Stop after the trip
+        id: active
+        run: |
+          if [ "$(date -u +%Y%m%d)" -le 20270628 ]; then echo "on=true" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
+        if: steps.active.outputs.on == 'true'
       - name: Read database URL from config.js
+        if: steps.active.outputs.on == 'true'
         id: cfg
         run: |
           url=$(grep -oE 'databaseURL:[[:space:]]*"[^"]+"' config.js | sed -E 's/.*"([^"]+)"/\1/' || true)
@@ -30,6 +45,11 @@ jobs:
         if: steps.cfg.outputs.url != ''
         with:
           python-version: "3.12"
-      - name: Enrich pending houses
+      - name: Watch for new houses (about 5h40)
         if: steps.cfg.outputs.url != ''
-        run: python scripts/enrich.py firebase "${{ steps.cfg.outputs.url }}"
+        run: python scripts/enrich.py watch "${{ steps.cfg.outputs.url }}" 20400
+      - name: Start the next run
+        if: always() && steps.cfg.outputs.url != '' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run enrich.yml --repo "$GITHUB_REPOSITORY" --ref main
