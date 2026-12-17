@@ -241,7 +241,7 @@ def terrain(lat, lng):
         ring = [e for e, p in zip(el, pts) if p[2] == r]
         steps += [abs(ring[i] - ring[i - 1]) for i in range(len(ring))]
     rough = sum(steps) / len(steps)
-    if relief < 120 and rough < 25:
+    if relief < 60:
         label = "Flat"
     elif relief < 350 and rough < 70:
         label = "Rolling"

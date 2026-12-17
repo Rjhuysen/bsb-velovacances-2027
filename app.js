@@ -27,7 +27,10 @@ const state = {
 };
 const houses = () => {
   const all = { ...state.seed };
-  for (const [k, v] of Object.entries(state.remote)) all[k] = { ...(all[k] || {}), ...v, _remote: !state.seed[k] };
+  for (const [k, v] of Object.entries(state.remote)) {
+    if ((v.trip || "jun2027") !== TRIP.id) continue; // the database is shared with other trip pages
+    all[k] = { ...(all[k] || {}), ...v, _remote: !state.seed[k] };
+  }
   return all;
 };
 function tally(id) {
@@ -128,8 +131,8 @@ function renderList() {
   $("#countLbl").textContent = arr.length === 1 ? "house" : "houses";
   $("#list").innerHTML = arr.length ? arr.map(([id, h]) => {
     const ph = h.photos && h.photos[0];
-    const near = (h.nearby || []).slice(0, 3).map((n) => `<b>${esc(n.name)}</b> ${fmtMin(n.min)}`).join(" · ");
-    const facts = [h.bedrooms && `${h.bedrooms} bedrooms`, h.beds && `${h.beds} beds`, h.baths && `${h.baths} baths`].filter(Boolean).join(" · ");
+    const near = (TRIP.nearby === false ? [] : h.nearby || []).slice(0, 3).map((n) => `<b>${esc(n.name)}</b> ${fmtMin(n.min)}`).join(" · ");
+    const facts = [h.bedrooms && `${h.bedrooms} bedrooms`, h.beds && `${h.beds} beds`, h.baths && `${h.baths} bath${h.baths == 1 ? "" : "s"}`].filter(Boolean).join(" · ");
     return `<li class="card${state.selected === id ? " active" : ""}" data-id="${id}" tabindex="0">
       ${ph ? `<img class="thumb" loading="lazy" src="${img(ph, 240)}" alt="">` : `<div class="thumb">🏠</div>`}
       <div class="card-body">
@@ -138,7 +141,7 @@ function renderList() {
         ${facts ? `<div class="facts">${facts}</div>` : ""}
         ${h.price ? `<div class="price-line"><span class="price">${eur(h.price)}</span><span class="pp">${eur(h.price / TRIP.guests / nights)} pp/night</span></div>` : `<div class="pp">price not set</div>`}
         ${near ? `<div class="near">🚗 ${near}</div>` : ""}
-        ${h.terrain ? `<div class="near">🚴 <b>${esc(h.terrain.label)}</b> · ${h.terrain.min}–${h.terrain.max} m around</div>` : ""}
+        ${h.terrain && TRIP.cycling !== false ? `<div class="near">🚴 <b>${esc(h.terrain.label)}</b> · ${h.terrain.min}–${h.terrain.max} m around</div>` : ""}
         <div class="card-foot">${statusBadge(h) || "<span></span>"}${voteHtml(id)}</div>
       </div>
     </li>`;
@@ -204,11 +207,11 @@ function renderDetail() {
         <div class="fact"><b>${h.bedrooms ?? "–"}</b><span>bedrooms</span></div>
         <div class="fact"><b>${h.beds ?? "–"}</b><span>beds</span></div>
         <div class="fact"><b>${h.baths ?? "–"}</b><span>baths</span></div></div>` : ""}
-      ${h.status === "pending" ? `<div class="d-sec"><div class="note-box">⏳ Details (photos, location, rooms, nearby towns) are being fetched from Airbnb. This usually takes 15–30 minutes; the page updates by itself.</div></div>` : ""}
+      ${h.status === "pending" ? `<div class="d-sec"><div class="note-box">⏳ Details (photos, location, rooms, nearby towns) are being fetched from Airbnb. This usually takes a minute or two; the page updates by itself.</div></div>` : ""}
       ${h.status === "failed" ? `<div class="d-sec"><div class="note-box">Couldn't fetch the details from Airbnb automatically${h.error ? ` (${esc(h.error)})` : ""}. Open the listing for the full info.</div></div>` : ""}
       ${h.note ? sec(`Why ${esc(h.addedBy || "someone")} likes it`, `<div class="note-box">${esc(h.note)}</div>`) : (h.addedBy ? sec("Added by", `<p>${esc(h.addedBy)}</p>`) : "")}
-      ${sec("Nearby · driving time", h.nearby && h.nearby.length ? `<div class="drive">${h.nearby.map((n) => `<span>${esc(n.name)}</span><span class="t">${fmtMin(n.min)}</span><span class="k">${n.km} km</span>`).join("")}</div>` : "")}
-      ${sec("Cycling", h.terrain || h.cycling ? `
+      ${sec("Nearby · driving time", TRIP.nearby !== false && h.nearby && h.nearby.length ? `<div class="drive">${h.nearby.map((n) => `<span>${esc(n.name)}</span><span class="t">${fmtMin(n.min)}</span><span class="k">${n.km} km</span>`).join("")}</div>` : "")}
+      ${sec("Cycling", TRIP.cycling !== false && (h.terrain || h.cycling) ? `
         ${h.terrain ? `<div class="terrain"><span class="t-label t-${esc(h.terrain.label.toLowerCase())}">${esc(h.terrain.label)}</span>
           <span class="muted">House at ${h.terrain.home} m · ${h.terrain.min}–${h.terrain.max} m within 15 km · highest point within 25 km: ${h.terrain.max25} m</span></div>` : ""}
         ${h.cycling ? `<p style="margin-top:8px">${esc(h.cycling)}</p>` : ""}` : "")}
@@ -280,10 +283,11 @@ $("#addForm").addEventListener("submit", async (e) => {
   if (!lid) { $("#fMsg").textContent = "That doesn't look like an Airbnb listing link (it should contain /rooms/<number>)."; return; }
   const key = "a" + lid;
   if (houses()[key]) { dlg.close(); toast("That house is already on the list."); select(key, true); return; }
+  if (state.remote[key]) { $("#fMsg").textContent = "That house is already on another trip page, so it can't be added here too."; return; }
   const name = $("#fName").value.trim(); store.set("name", name);
   const price = parseFloat($("#fPrice").value);
   const rec = {
-    url: `https://www.airbnb.com/rooms/${lid}`, status: "pending", createdAt: Date.now(),
+    url: `https://www.airbnb.com/rooms/${lid}`, status: "pending", createdAt: Date.now(), trip: TRIP.id,
     ...(price > 0 ? { price: Math.round(price) } : {}),
     ...(name ? { addedBy: name } : {}),
     ...($("#fNote").value.trim() ? { note: $("#fNote").value.trim() } : {}),
@@ -292,7 +296,7 @@ $("#addForm").addEventListener("submit", async (e) => {
   try {
     const { ref, set } = state.fb;
     await set(ref(state.db, `houses/${key}`), rec);
-    dlg.close(); toast("Added! Details will appear within ~15–30 minutes."); select(key, false);
+    dlg.close(); toast("Added! Details will appear in a minute or two."); select(key, false);
   } catch (err) { $("#fMsg").textContent = "Couldn't save: " + err.message; }
   finally { $("#addSubmit").disabled = false; }
 });
